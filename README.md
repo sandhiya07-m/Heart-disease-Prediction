@@ -117,15 +117,6 @@ The easiest free option is [Streamlit Community Cloud](https://streamlit.io/clou
 └── tests/
 ```
 
-## Authors
-
-Built as a team project by:
-
-- **YOUR NAME** - [@YOUR-USERNAME](https://github.com/YOUR-USERNAME) - (your role, e.g. model comparison, Streamlit app, testing)
-- **TEAMMATE NAME** - [@TEAMMATE-USERNAME](https://github.com/TEAMMATE-USERNAME) - (their role)
-
-The original version of this project lives at [TEAMMATE-USERNAME/REPO-NAME](https://github.com/TEAMMATE-USERNAME/REPO-NAME); this repository is my continued version of it.
-
 ## License
 
 MIT - see [LICENSE](LICENSE).
